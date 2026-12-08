@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_multiresistencia_princomp",
+  "source_file": "multiresistencia.sas",
+  "source_blob_sha": "8a1f2e0d379033559a2a62c771fecbbbe9ff8efa",
+  "source_commit": "1cde6b98812358058d1527d20b39e0b343c28ebb",
+  "notes": "CORR, PRINCOMP, CLUSTER and TREE on soil depth profile; script unmodified"
+}

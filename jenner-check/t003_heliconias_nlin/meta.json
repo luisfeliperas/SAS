@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_heliconias_nlin",
+  "source_file": "heliconias.sas",
+  "source_blob_sha": "a8350d2d6611b5fb021b8d71f167c91ff8c56f71",
+  "source_commit": "1cde6b98812358058d1527d20b39e0b343c28ebb",
+  "notes": "PROC NLIN fit of total biomass over time; script unmodified"
+}

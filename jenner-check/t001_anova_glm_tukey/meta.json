@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_anova_glm_tukey",
+  "source_file": "Anova.sas",
+  "source_blob_sha": "0e734f818ce9a9b30286e063e348a8cdd837cefc",
+  "source_commit": "1cde6b98812358058d1527d20b39e0b343c28ebb",
+  "notes": "Two-factor GLM with Tukey comparisons and residual normality check; script copied unmodified (inline data), autoexec caps rows"
+}

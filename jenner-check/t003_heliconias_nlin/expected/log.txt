@@ -1,0 +1,30 @@
+1          options obs=100;
+NOTE: Option OBS changed to 100.
+2
+3          data heliconia;
+4          input Tempo 1-4 R 5-6 PA 7-14 Raize 15-22 Total 23-30 N 31-36	P 37-42 K 43-48 Ca 49-54 Mg 55-60 S 61-65 Cu 66-71 Fe 72-78 Zn 79-84 Mn	85-91 B 92-97;
+5          cards;
+51         ;
+NOTE: DATA WORK.HELICONIA
+
+NOTE: Processing inline DATALINES (45 lines)
+
+NOTE: The data set WORK.HELICONIA has 45 observations and 16 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+52         proc print data=heliconia;
+53         run;
+NOTE: PROC PRINT data=WORK.HELICONIA
+
+
+NOTE: There were 45 observations read from the data set WORK.HELICONIA.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+54         proc nlin data=heliconia plots=all ; *Não precisa colocar método, ele procura o melhor ajuste;
+55         parms a=1 c=0.01; *Nos varores dos parametros colocar valores que sejam proximo aos reais ou valores baixos;
+56         model Total=a+exp(c*Tempo);
+57         run;
+NOTE: PROC NLIN data=WORK.HELICONIA
+

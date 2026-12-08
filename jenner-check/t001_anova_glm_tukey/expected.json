@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-12-08T05:10:15.756966Z",
+  "_captured_run_id": "r_3dd36713c3b844768fd51b7c782809dd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.SOLOS has 80 observations and 3 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

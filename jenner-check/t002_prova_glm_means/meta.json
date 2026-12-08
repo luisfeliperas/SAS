@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_prova_glm_means",
+  "source_file": "Prova.sas",
+  "source_blob_sha": "10f2b142fd08cb7b02635f227824c2f68f2d54bb",
+  "source_commit": "1cde6b98812358058d1527d20b39e0b343c28ebb",
+  "notes": "One-way GLM with multiple comparison tests, contrasts, CORR, REG, PLOT, UNIVARIATE; script unmodified"
+}

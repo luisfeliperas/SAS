@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-08T05:10:15.790466Z",
+  "_captured_run_id": "r_719a69303acb462296a5eb9b088cbf31",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.MULTI has 14 observations and 4 variables.",
+    "NOTE: The data set WORK.PRIN has 14 observations and 7 variables.",
+    "NOTE: The data set WORK.PRIN has 14 observations and 7 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

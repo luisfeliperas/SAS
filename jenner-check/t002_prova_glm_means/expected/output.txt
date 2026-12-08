@@ -1,0 +1,360 @@
+                                                         Prova                     05:09 Tuesday, December 8, 2026     1
+
+                                              Obs    adubacao    diametro
+
+                                                1         0         10
+                                                2         0         11
+                                                3         0         11
+                                                4         0         11
+                                                5        50         11
+                                                6        50         10
+                                                7        50         11
+                                                8        50         10
+                                                9       100          9
+                                               10       100          9
+                                               11       100         10
+                                               12       100         10
+                                               13       150         12
+                                               14       150         11
+                                               15       150         12
+                                               16       150         13
+
+                                                         Prova                     05:09 Tuesday, December 8, 2026     2
+
+                                                   The GLM Procedure
+                                                Class Level Information     
+
+                                            Class       Levels  Values      
+                                            --------  --------  ------------
+                                            adubacao         4  0 50 100 150
+
+                                         Number of Observations Read        16
+                                         Number of Observations Used        16
+
+                                                   The GLM Procedure
+                                              Dependent Variable: diametro                       
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   3     12.68750000   4.22916667     10.68    0.0010
+                       Error                  12      4.75000000   0.39583333                    
+                       Corrected Total        15     17.43750000                                 
+
+                                      R-Square  Coeff Var  Root MSE  diametro Mean
+                                      --------  ---------  --------  -------------
+                                      0.727599   5.886810  0.629153       10.68750
+
+                            Source          DF    Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            adubacao         3  12.68750000   4.22916667     10.68    0.0010
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            adubacao         3  12.68750000   4.22916667     10.68    0.0010
+
+                                                    Contrast Results                         
+
+                           Contrast          DF  Contrast SS  Mean Square   F Value    Pr > F
+                           ----------  --------  -----------  -----------  --------  --------
+                           A vs B_C_D         1   0.02083333   0.02083333      0.05    0.8224
+                           A vs B_C           1   1.50000000   1.50000000      3.79    0.0754
+                           A vs C_D           1   0.00000000   0.00000000      0.00    1.0000
+
+                                               Means for Effect: adubacao      
+
+                                         Level         Mean   Std Dev         N
+                                         --------  --------  --------  --------
+                                         0         10.75000   0.50000         4
+                                         50        10.50000   0.57735         4
+                                         100        9.50000   0.57735         4
+                                         150       12.00000   0.81650         4
+
+                                   Tukey's Studentized Range (HSD) Test for diametro
+
+                                             
+                                   -----------------------------------  --------
+                                   Alpha                                    0.05
+                                   Error Degrees of Freedom                   12
+                                   Error Mean Square                    0.395833
+                                   Critical Value of Studentized Range   4.19866
+                                   Minimum Significant Difference         1.3208
+
+                                               Means for Effect: adubacao      
+
+                                         Level         Mean   Std Dev         N
+                                         --------  --------  --------  --------
+                                         0         10.75000   0.50000         4
+                                         50        10.50000   0.57735         4
+                                         100        9.50000   0.57735         4
+                                         150       12.00000   0.81650         4
+
+                                   Tukey's Studentized Range (HSD) Test for diametro
+
+                                             
+                                   -----------------------------------  --------
+                                   Alpha                                    0.01
+                                   Error Degrees of Freedom                   12
+                                   Error Mean Square                    0.395833
+                                   Critical Value of Studentized Range   5.50163
+                                   Minimum Significant Difference         1.7307
+
+                                               Means for Effect: adubacao      
+
+                                         Level         Mean   Std Dev         N
+                                         --------  --------  --------  --------
+                                         0         10.75000   0.50000         4
+                                         50        10.50000   0.57735         4
+                                         100        9.50000   0.57735         4
+                                         150       12.00000   0.81650         4
+
+                                       Duncan's Multiple Range Test for diametro
+
+                                  
+                                       ------------------------  --------
+                                       Alpha                         0.05
+                                       Error Degrees of Freedom        12
+                                       Error Mean Square         0.395833
+
+                                               Means for Effect: adubacao      
+
+                                         Level         Mean   Std Dev         N
+                                         --------  --------  --------  --------
+                                         0         10.75000   0.50000         4
+                                         50        10.50000   0.57735         4
+                                         100        9.50000   0.57735         4
+                                         150       12.00000   0.81650         4
+
+                                       Duncan's Multiple Range Test for diametro
+
+                                  
+                                       ------------------------  --------
+                                       Alpha                         0.01
+                                       Error Degrees of Freedom        12
+                                       Error Mean Square         0.395833
+
+                                               Means for Effect: adubacao      
+
+                                         Level         Mean   Std Dev         N
+                                         --------  --------  --------  --------
+                                         0         10.75000   0.50000         4
+                                         50        10.50000   0.57735         4
+                                         100        9.50000   0.57735         4
+                                         150       12.00000   0.81650         4
+
+                                 Dunnett's Two-sided t Tests for adubacao (control: 0)
+
+                                 Group     Control   t Statistic  Pr > |t|
+                                 --------  --------  -----------  --------
+                                 50        0             -0.5620    0.8970
+                                 100       0             -2.8098    0.0399
+                                 150       0              2.8098    0.0399
+
+                                               Means for Effect: adubacao      
+
+                                         Level         Mean   Std Dev         N
+                                         --------  --------  --------  --------
+                                         0         10.75000   0.50000         4
+                                         50        10.50000   0.57735         4
+                                         100        9.50000   0.57735         4
+                                         150       12.00000   0.81650         4
+
+                                 Dunnett's Two-sided t Tests for adubacao (control: 0)
+
+                                 Group     Control   t Statistic  Pr > |t|
+                                 --------  --------  -----------  --------
+                                 50        0             -0.5620    0.8970
+                                 100       0             -2.8098    0.0399
+                                 150       0              2.8098    0.0399
+
+                                               Means for Effect: adubacao      
+
+                                         Level         Mean   Std Dev         N
+                                         --------  --------  --------  --------
+                                         0         10.75000   0.50000         4
+                                         50        10.50000   0.57735         4
+                                         100        9.50000   0.57735         4
+                                         150       12.00000   0.81650         4
+
+                                              Scheffe's Test for diametro       
+
+                                        
+                                        ------------------------------  --------
+                                        Alpha                               0.05
+                                        Error Degrees of Freedom              12
+                                        Error Mean Square               0.395833
+                                        Critical Value of F              3.49029
+                                        Minimum Significant Difference    1.4396
+
+                                               Means for Effect: adubacao      
+
+                                         Level         Mean   Std Dev         N
+                                         --------  --------  --------  --------
+                                         0         10.75000   0.50000         4
+                                         50        10.50000   0.57735         4
+                                         100        9.50000   0.57735         4
+                                         150       12.00000   0.81650         4
+
+                                              Scheffe's Test for diametro       
+
+                                        
+                                        ------------------------------  --------
+                                        Alpha                               0.01
+                                        Error Degrees of Freedom              12
+                                        Error Mean Square               0.395833
+                                        Critical Value of F              5.95254
+                                        Minimum Significant Difference    1.8800
+
+                                                         Prova                     05:09 Tuesday, December 8, 2026     3
+
+                                                   The CORR Procedure
+
+                                            2  Variables:  adubacao diametro
+
+
+                                                   Simple Statistics
+
+                     Variable         N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                     adubacao        16    75.00000    57.73503        1200     0.00000   150.00000
+                     diametro        16    10.68750     1.07819   171.00000     9.00000    13.00000
+
+
+                                        Pearson Correlation Coefficients, N = 16
+                                              Prob > |r| under H0: Rho=0
+
+                                                        adubacao      diametro
+
+                                          adubacao       1.00000       0.29451
+                                                                        0.2682
+
+                                          diametro       0.29451       1.00000
+                                                          0.2682
+                                                AJUSTE DA FUNCAO LINEAR            05:09 Tuesday, December 8, 2026     4
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: diametro                                              
+
+                                         Number of Observations Read        16
+                                         Number of Observations Used        16
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1   1.51250   1.51250      1.33    0.2682
+                           Error                  14  15.92500   1.13750                    
+                           Corrected Total        15  17.43750                              
+
+                               Root MSE             1.06654    R-Square            0.0867
+                               Dependent Mean      10.68750    Adj R-Sq            0.0215
+                               Coeff Var            9.97929
+
+                                                  Parameter Estimates                       
+
+                           Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+                           ---------  --------  --------  --------------  --------  --------
+                           Intercept         1  10.27500         0.44616     23.03    <.0001
+                           adubacao          1   0.00550         0.00477      1.15    0.2682
+
+                                           PLOT DE RESIDUOS P/ AJUSTE LINEAR       05:09 Tuesday, December 8, 2026     5
+
+       Plot of RESIDO*adubacao.  Legend: A = 1 obs, B = 2 obs, etc.       
+
+ 2 +                                                                     A
+   |                                                                      
+   |                                                                      
+   |                                                                      
+   |                                                                      
+ 1 +                                                                     B
+   |C                                                                     
+   |                                                                      
+   |                       B                                              
+   |                                                                      
+ 0 +---------------------------------------------------------------------A
+   |A                                                                     
+   |                                                                      
+   |                       B                                              
+   |                                              B                       
+-1 +                                                                      
+   |                                                                      
+   |                                                                      
+   |                                                                      
+   |                                              B                       
+-2 +                                                                      
+   ++----------------------+----------------------+----------------------+
+     0                     50                     100                    150
+                                    adubacao
+
+
+                                           TESTE DE NORMALIDADE DOS RESIDUOS       05:09 Tuesday, December 8, 2026     6
+
+                                                The UNIVARIATE Procedure
+                                             Variable:  RESIDO  (Residual)
+
+                                                        Moments
+
+                            N                          16    Sum Weights                 16
+                            Mean               -4.441E-16    Sum Observations    -7.105E-15
+                            Std Deviation       1.0303721    Variance            1.06166667
+                            Skewness           -0.2780324    Kurtosis             -0.300562
+                            Uncorrected SS         15.925    Corrected SS            15.925
+                            Coeff Variation    -2.3202E17    Std Error Mean      0.25759303
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     -0.00000     Std Deviation            1.03037
+                                 Median    0.17500     Variance                 1.06167
+                                 Mode      0.72500     Range                    3.72500
+                                                       Interquartile Range      1.41250
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  -172E-17    Pr > |t|    1.0000
+                                    Sign           M         0    Pr >= |M|   1.0000
+                                    Signed Rank    S         4    Pr >= |S|   0.8480
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.946425    Pr < W       0.4353
+                              Kolmogorov-Smirnov    D     0.168848    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.062100    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.398195    Pr > A-Sq   >0.2500
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max      1.9000
+                                                99%           1.9000
+                                                95%           1.9000
+                                                90%           0.9000
+                                                75% Q3        0.7250
+                                                50% Median    0.1750
+                                                25% Q1       -0.6875
+                                                10%          -1.8250
+                                                5%           -1.8250
+                                                1%           -1.8250
+                                                0% Min       -1.8250
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                           -1.825        10     0.725         3
+                                           -1.825         9     0.725         4
+                                           -0.825        12     0.900        13
+                                           -0.825        11     0.900        15
+                                           -0.550         8     1.900        16
+
